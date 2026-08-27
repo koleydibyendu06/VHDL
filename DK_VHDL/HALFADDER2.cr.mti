@@ -1,0 +1,25 @@
+E:/DK_VHDL/xg.vhd {1 {vcom -work work -2002 -explicit -stats=none E:/DK_VHDL/xg.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity xg
+-- Compiling architecture xg_data of xg
+
+} {} {}} E:/DK_VHDL/ha_com.vhd {1 {vcom -work work -2002 -explicit -stats=none E:/DK_VHDL/ha_com.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ha_com
+-- Compiling architecture ha_component of ha_com
+
+} {} {}} E:/DK_VHDL/ag.vhd {1 {vcom -work work -2002 -explicit -stats=none E:/DK_VHDL/ag.vhd
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ag
+-- Compiling architecture ag_data of ag
+
+} {} {}}

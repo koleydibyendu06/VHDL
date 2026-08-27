@@ -1,0 +1,175 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+Eag
+Z0 w1734087533
+Z1 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z2 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 25
+Z3 dE:/DK_VHDL
+Z4 8E:/DK_VHDL/ag.vhd
+Z5 FE:/DK_VHDL/ag.vhd
+l0
+L3 1
+VPIUn`i5jB9NH@Nz9ON^VC2
+!s100 WJ[C?bb32ASIz9C<zcKV61
+Z6 OV;C;2020.1;71
+32
+Z7 !s110 1734087917
+!i10b 1
+Z8 !s108 1734087917.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|E:/DK_VHDL/ag.vhd|
+Z10 !s107 E:/DK_VHDL/ag.vhd|
+!i113 1
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Aag_data
+R1
+R2
+Z13 DEx4 work 2 ag 0 22 PIUn`i5jB9NH@Nz9ON^VC2
+!i122 25
+l8
+L7 4
+Z14 V<4_i79gBMMo1M[nX^A78H1
+Z15 !s100 b2dWzCk`6d=?D5c6LnRlj1
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eha_com
+Z16 w1734087912
+R1
+R2
+!i122 23
+R3
+Z17 8E:/DK_VHDL/ha_com.vhd
+Z18 FE:/DK_VHDL/ha_com.vhd
+l0
+L3 1
+V4IInc1U1ejDL9iW@geQ3o2
+!s100 lLf=O63CF>FA@STikW1XC0
+R6
+32
+Z19 !s110 1734087916
+!i10b 1
+Z20 !s108 1734087916.000000
+Z21 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|E:/DK_VHDL/ha_com.vhd|
+Z22 !s107 E:/DK_VHDL/ha_com.vhd|
+!i113 1
+R11
+R12
+Aha_component
+R1
+R2
+DEx4 work 6 ha_com 0 22 4IInc1U1ejDL9iW@geQ3o2
+!i122 23
+l16
+L7 13
+V@@M;:_K>[>fNZEE4VI0kh3
+!s100 6Fb[EdjTSWAl22dHYMR;B0
+R6
+32
+R19
+!i10b 1
+R20
+R21
+R22
+!i113 1
+R11
+R12
+Eha_data
+Z23 w1734084869
+R1
+R2
+!i122 1
+R3
+Z24 8E:/DK_VHDL/ha_data.vhd
+Z25 FE:/DK_VHDL/ha_data.vhd
+l0
+L3 1
+VEH>SCM=Kz^mhK70>IGf820
+!s100 3J^klYBH9ZLK7`[ka8>8[3
+R6
+32
+Z26 !s110 1734084928
+!i10b 1
+Z27 !s108 1734084928.000000
+Z28 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|E:/DK_VHDL/ha_data.vhd|
+Z29 !s107 E:/DK_VHDL/ha_data.vhd|
+!i113 1
+R11
+R12
+Aha_data_arch
+R1
+R2
+DEx4 work 7 ha_data 0 22 EH>SCM=Kz^mhK70>IGf820
+!i122 1
+l8
+L7 5
+V3Yne6E@NB^azYGhzO`<zM0
+!s100 J:d<`>NMSo1L5AYmkBPZP0
+R6
+32
+R26
+!i10b 1
+R27
+R28
+R29
+!i113 1
+R11
+R12
+Exg
+Z30 w1734087544
+R1
+R2
+!i122 24
+R3
+Z31 8E:/DK_VHDL/xg.vhd
+Z32 FE:/DK_VHDL/xg.vhd
+l0
+L3 1
+VS5[Wd5_Q808WmiP<1GLhn0
+!s100 ga<3Z52]hXn?`B:9`iHPD2
+R6
+32
+R7
+!i10b 1
+R20
+Z33 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|E:/DK_VHDL/xg.vhd|
+Z34 !s107 E:/DK_VHDL/xg.vhd|
+!i113 1
+R11
+R12
+Axg_data
+R1
+R2
+DEx4 work 2 xg 0 22 S5[Wd5_Q808WmiP<1GLhn0
+!i122 24
+l8
+L7 4
+VOQRE9;[HTCBSf[JTRd:DG2
+!s100 O=fAbmV>Lg`:DI?1W<MF71
+R6
+32
+R7
+!i10b 1
+R20
+R33
+R34
+!i113 1
+R11
+R12

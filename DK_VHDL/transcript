@@ -1,0 +1,74 @@
+# Compile of ha_com.vhd failed with 1 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 1 error.
+# Compile of ha_com.vhd failed with 2 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 2 errors.
+# Compile of ha_com.vhd failed with 2 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 2 errors.
+# Compile of ha_com.vhd failed with 2 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 2 errors.
+# Compile of ha_com.vhd failed with 2 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 2 errors.
+# Compile of ha_com.vhd failed with 2 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 2 errors.
+# Compile of ha_com.vhd failed with 1 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 1 error.
+# Compile of ha_com.vhd failed with 1 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 1 error.
+# Compile of ha_com.vhd failed with 1 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 1 error.
+# Compile of ha_com.vhd failed with 1 errors.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 1 failed with 1 error.
+# Compile of ha_com.vhd was successful.
+# Compile of xg.vhd was successful.
+# Compile of ag.vhd was successful.
+# 3 compiles, 0 failed with no errors.
+vsim work.ha_com
+# vsim work.ha_com 
+# Start time: 16:35:59 on Dec 13,2024
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.ha_com(ha_component)
+# Loading work.xg(xg_data)
+# Loading work.ag(ag_data)
+add wave -position insertpoint  \
+sim:/ha_com/X
+add wave -position insertpoint  \
+sim:/ha_com/Y
+add wave -position insertpoint  \
+sim:/ha_com/S
+add wave -position insertpoint  \
+sim:/ha_com/C
+force -freeze sim:/ha_com/X 0 0
+force -freeze sim:/ha_com/Y 0 0
+run
+force -freeze sim:/ha_com/Y 1 0
+run
+force -freeze sim:/ha_com/X 1 0
+force -freeze sim:/ha_com/Y 0 0
+run
+force -freeze sim:/ha_com/Y 1 0
+run
+quit -sim
+# End time: 16:39:38 on Dec 13,2024, Elapsed time: 0:03:39
+# Errors: 0, Warnings: 23
